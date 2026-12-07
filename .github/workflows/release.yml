@@ -41,7 +41,7 @@ jobs:
           {
             echo "tools=just@$(sed -n 's/^just=//p' scripts/ci-tools.lock),shellcheck@$(sed -n 's/^shellcheck=//p' scripts/ci-tools.lock),shfmt@$(sed -n 's/^shfmt=//p' scripts/ci-tools.lock),typos@$(sed -n 's/^typos=//p' scripts/ci-tools.lock)"
           } >> "$GITHUB_OUTPUT"
-      - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+      - uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960 # v2.90.13
         with:
           tool: ${{ steps.lock.outputs.tools }}
       - name: Install lefthook
